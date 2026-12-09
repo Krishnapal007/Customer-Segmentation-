@@ -41,7 +41,6 @@ Customer-Segmentation/
 ├── app.py
 ├── main.py
 ├── README.md
-└── requirements.txt
 ```
 
 ## 📊 Dataset Description
